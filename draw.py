@@ -44,10 +44,10 @@ LAYER_RENAME = {
 
 # Corne thumb layer-tap key positions -> hold label (same for CAGS and GASC)
 THUMB_HOLD_LEGEND = {
-    36: "mouse",
-    37: "cursor",
-    38: "number",
-    40: "symbol",
+    30: "mouse",
+    31: "cursor",
+    32: "number",
+    34: "symbol",
 }
 
 def enrich_held_layer_legends(layers: dict[str, list]) -> None:

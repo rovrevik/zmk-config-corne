@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-ZMK firmware configuration for the Corne Wireless split ergonomic keyboard (42 keys, nice_nano_v2 board, nice_view display). Built for the CorneWireless product.
+ZMK firmware configuration for the Corne Wireless split ergonomic keyboard (36 keys, 5-column, nice_nano_v2 board, nice_view display). Built for the CorneWireless product.
 
 ## Build Commands
 
@@ -49,7 +49,7 @@ FCN_PAD activates as a conditional layer when CURSOR + SYM_PAD are both active.
 
 **Thumb keys**: Use `thumb_ht` (balanced hold-tap) for layer access — left thumb has MOUSE/CURSOR/NUM_PAD layers, right thumb has SYM_PAD.
 
-**Key position constants**: `LEFT_KEY_POSITIONS` and `RIGHT_KEY_POSITIONS` define which physical keys belong to each half, used by home row mod `hold-trigger-key-positions` to prevent same-hand misfires.
+**Key position constants**: `LEFT_KEY_POSITIONS` and `RIGHT_KEY_POSITIONS` define which physical keys belong to each half of the 36-key (5-column) layout, used by home row mod `hold-trigger-key-positions` to prevent same-hand misfires. The firmware default is `foostan_corne_5col_layout` (set in `config/corne.keymap`).
 
 ## Config
 
