@@ -120,7 +120,8 @@
 home row timings
 For advanced tuning of HRM values, see: ZMK HRM Best Practice Values [SUNAKU]
 [rovrevik: ZMK HRM Best Practice Values](https://docs.google.com/spreadsheets/d/1GeZ9UrOPWeVbzzsioyp9oQYQoQKxpyiTL4z8DZa1vXg)
-[TaylorKey: ZMK HRM Best Practice Values](https://docs.google.com/spreadsheets/d/1ESgObQelyz4lnKlfwLYsmofLJulOMK5RdGBsopLe2o8)
+[Moosy Research: Home-Row Mods (HRM) Lag & Latency](https://sites.google.com/view/tailorkey/faq?authuser=0#h.ov3ovhz5492l)
+[Moosy Research: TaylorKey: ZMK HRM Best Practice Values](https://docs.google.com/spreadsheets/d/1ESgObQelyz4lnKlfwLYsmofLJulOMK5RdGBsopLe2o8)
 started at "normal" and moving towards "faster".
 */
 #define HRM_I_TAPPING_TERM_MS       282
