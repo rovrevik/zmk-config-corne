@@ -21,7 +21,9 @@ parse_config:
     lthm_c_gasc: { hidden: true }
     lthm_v_cags: { hidden: true }
     lthm_v_gasc: { hidden: true }
-    gui_return_cags: { hidden: true }
+    gui_return_cags: { align: right, offset: -1.5 }
+    comment_out_line_cags: { align: left, offset: 0.25 }
+    activate_terminal_cags: { align: left, offset: 0.25 }
 
   # Short names on layer-tap / &mo legends (keys must match display-name from corne.keymap)
   # https://github.com/caksoylar/keymap-drawer/blob/main/CONFIGURATION.md#layer_legend_map
@@ -71,7 +73,7 @@ parse_config:
     '&kp LG(A)': all
     '&kp LG(S)': save
     '&kp LG(F)': find
-    '&kp LG(G)': next
+    '&kp LG(G)': find next
     '&kp LG(C)': copy
     '&kp LG(V)': paste
     '&kp LG(X)': cut
@@ -112,5 +114,12 @@ parse_config:
     '&mmv MOVE_DOWN': down
     '&mmv MOVE_LEFT': left
     '&mmv MOVE_RIGHT': right
+    '&msc SCRL_LEFT': lscroll
     '&msc SCRL_UP': uscroll
     '&msc SCRL_DOWN': dscroll
+    '&msc SCRL_RIGHT': rscroll
+
+draw_config:
+  svg_extra_style: |
+    svg.keymap { font-size: 10px; }
+    text.combo { font-size: 6px; }
