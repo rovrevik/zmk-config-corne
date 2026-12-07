@@ -42,7 +42,7 @@ LAYER_RENAME = {
     "SymG": "Linux Symbol Pad (SymG GASC)",
 }
 
-# Corne thumb layer-tap key positions -> hold label (same for CAGS and GASC)
+# Thumb layer-tap key positions -> hold label (same for CAGS and GASC)
 THUMB_HOLD_LEGEND = {
     30: "mouse",
     31: "cursor",
