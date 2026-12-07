@@ -90,7 +90,7 @@ parse_config:
     # '&studio_unlock': STUDIO
     # '&capsword': capsword
 
-    # Home row mod holds (expanded from LHRM_* / RHRM_* LCTRL, LALT, …)
+    # Home row mod holds (expanded from LHRM_* / RHRM_* LCTRL, LALT, ...)
     '&kp LCTRL': lctrl
     '&kp LALT': lalt
     '&kp LGUI': lgui
