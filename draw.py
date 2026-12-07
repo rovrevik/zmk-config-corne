@@ -96,7 +96,15 @@ OUT.mkdir(parents=True, exist_ok=True)
 KEYMAP_SVG = OUT / "keymap.svg"
 
 subprocess.run(
-    ["keymap", "-c", str(CONFIG), "draw", "-", "-o", str(KEYMAP_SVG)],
+    [
+        "keymap",
+        "-c",
+        str(CONFIG),
+        "draw",
+        "-",
+        "-o",
+        str(KEYMAP_SVG),
+    ],
     input=buf.getvalue(),
     text=True,
     check=True,
