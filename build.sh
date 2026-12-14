@@ -1,35 +1,36 @@
-#!/bin/bash
+#!/usr/bin/env bash
 
-# Cleaning build directories:** If you get "Build directory targets board X, but board Y was specified":
-# - Use `--pristine` flag: `west build --pristine ...`
-# - Or clean all builds: `rm -rf build/*`
-# https://zmk.dev/docs/development/local-toolchain/build-flash#building-from-zmk-config-folder
+# https://zmk.dev/docs/development/local-toolchain/build-flash
+
+set -eu
+
+cd /work/.west-workspace
 
 # Settings reset
-west build -s app -d build/settings_reset -b nice_nano_v2 \
+west build -s zmk/app -d /work/build/settings_reset -b nice_nano//zmk \
   --pristine \
   -- \
   -DSHIELD="settings_reset" \
-  -DZMK_CONFIG=/workspaces/zmk-config/config
+  -DZMK_CONFIG=/work/config
 
-# zmk/build/reset/zephyr/zmk.uf2
+# /work/build/settings_reset/zephyr/zmk.uf2
 
 # Left half
-west build -s app -d build/left -b nice_nano_v2 -S studio-rpc-usb-uart \
+west build -s zmk/app -d /work/build/left -b nice_nano//zmk -S studio-rpc-usb-uart \
   --pristine \
   -- \
   -DSHIELD="corne_left nice_view_adapter nice_view" \
-  -DZMK_CONFIG=/workspaces/zmk-config/config \
-  -DZMK_EXTRA_MODULES=/workspaces/zmk-config
+  -DZMK_CONFIG=/work/config \
+  -DZMK_EXTRA_MODULES=/work
 
-# zmk/build/left/zephyr/zmk.uf2
+# /work/build/left/zephyr/zmk.uf2
 
 # Right half
-west build -s app -d build/right -b nice_nano_v2 \
+west build -s zmk/app -d /work/build/right -b nice_nano//zmk \
   --pristine \
   -- \
   -DSHIELD="corne_right nice_view_adapter nice_view" \
-  -DZMK_CONFIG=/workspaces/zmk-config/config \
-  -DZMK_EXTRA_MODULES=/workspaces/zmk-config
+  -DZMK_CONFIG=/work/config \
+  -DZMK_EXTRA_MODULES=/work
 
-# zmk/build/right/zephyr/zmk.uf2
+# /work/build/right/zephyr/zmk.uf2

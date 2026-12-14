@@ -1,5 +1,3 @@
-.DS_Store
-
-out/
-.venv-draw/
-__pycache__/
+.west-workspace/
+build/
+!build/keymap/*.svg

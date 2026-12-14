@@ -127,8 +127,8 @@ path.combo {
 svg.keymap { font-size: 10px; }
 text.combo { font-size: 6px; }
 </style>
-<g transform="translate(30, 0)" class="layer-macOS Base (BaseCgs CAGS)">
-<text x="0" y="28" class="label" id="macOS-Base-BaseCgs-CAGS">macOS Base (BaseCgs CAGS):</text>
+<g transform="translate(30, 0)" class="layer-macOS Base (BasC CAGS)">
+<text x="0" y="28" class="label" id="macOS-Base-BasC-CAGS">macOS Base (BasC CAGS):</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 49)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -273,12 +273,12 @@ text.combo { font-size: 6px; }
 </g>
 <g transform="translate(230, 213) rotate(15.0)" class="key keypos-31">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">SPACE</text>
+<text x="0" y="0" class="key tap">TAB</text>
 <text x="0" y="24" class="key hold">cursor</text>
 </g>
 <g transform="translate(295, 224) rotate(30.0)" class="key keypos-32">
 <rect rx="6" ry="6" x="-26" y="-40" width="52" height="80" class="key"/>
-<text x="0" y="0" class="key tap">TAB</text>
+<text x="0" y="0" class="key tap">SPACE</text>
 <text x="0" y="38" class="key hold">number</text>
 </g>
 <g transform="translate(433, 224) rotate(-30.0)" class="key keypos-33">
@@ -308,8 +308,8 @@ text.combo { font-size: 6px; }
 </g>
 </g>
 </g>
-<g transform="translate(30, 331)" class="layer-macOS Cursor (CrsrCgs CAGS)">
-<text x="0" y="28" class="label" id="macOS-Cursor-CrsrCgs-CAGS">macOS Cursor (CrsrCgs CAGS):</text>
+<g transform="translate(30, 331)" class="layer-macOS Cursor (CsrC CAGS)">
+<text x="0" y="28" class="label" id="macOS-Cursor-CsrC-CAGS">macOS Cursor (CsrC CAGS):</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 49)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -476,8 +476,8 @@ text.combo { font-size: 6px; }
 </g>
 </g>
 </g>
-<g transform="translate(30, 661)" class="layer-macOS Number Pad (NmPdCgs CAGS)">
-<text x="0" y="28" class="label" id="macOS-Number-Pad-NmPdCgs-CAGS">macOS Number Pad (NmPdCgs CAGS):</text>
+<g transform="translate(30, 661)" class="layer-macOS Number Pad (NumC CAGS)">
+<text x="0" y="28" class="label" id="macOS-Number-Pad-NumC-CAGS">macOS Number Pad (NumC CAGS):</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 49)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
@@ -648,8 +648,8 @@ text.combo { font-size: 6px; }
 </g>
 </g>
 </g>
-<g transform="translate(30, 992)" class="layer-macOS Symbol Pad (SyPdCgs CAGS)">
-<text x="0" y="28" class="label" id="macOS-Symbol-Pad-SyPdCgs-CAGS">macOS Symbol Pad (SyPdCgs CAGS):</text>
+<g transform="translate(30, 992)" class="layer-macOS Symbol Pad (SymC CAGS)">
+<text x="0" y="28" class="label" id="macOS-Symbol-Pad-SymC-CAGS">macOS Symbol Pad (SymC CAGS):</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 49)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
@@ -820,21 +820,17 @@ text.combo { font-size: 6px; }
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
 <text x="0" y="0" class="key trans tap">▽</text>
 </g>
-<g transform="translate(196, 35)" class="key keypos-3">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.6em">BT</tspan><tspan x="0" dy="1.2em">CLR</tspan>
-</text>
+<g transform="translate(196, 35)" class="key trans keypos-3">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
+<text x="0" y="0" class="key trans tap">▽</text>
 </g>
 <g transform="translate(252, 42)" class="key keypos-4">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">
-<tspan x="0" dy="-1.2em">BT</tspan><tspan x="0" dy="1.2em">CLR</tspan><tspan x="0" dy="1.2em">ALL</tspan>
-</text>
+<text x="0" y="0" class="key tap"><tspan style="font-size: 70%">&amp;sys_reset</tspan></text>
 </g>
-<g transform="translate(476, 42)" class="key trans keypos-5">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(476, 42)" class="key keypos-5">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
+<text x="0" y="0" class="key tap"><tspan style="font-size: 70%">&amp;sys_reset</tspan></text>
 </g>
 <g transform="translate(532, 35)" class="key keypos-6">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -852,29 +848,35 @@ text.combo { font-size: 6px; }
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">F10</text>
 </g>
-<g transform="translate(28, 105)" class="key trans keypos-10">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(28, 105)" class="key keypos-10">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
+<text x="0" y="0" class="key tap">
+<tspan x="0" dy="-0.6em">OUT</tspan><tspan x="0" dy="1.2em">TOG</tspan>
+</text>
 </g>
 <g transform="translate(84, 91)" class="key trans keypos-11">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
 <text x="0" y="0" class="key trans tap">▽</text>
 </g>
-<g transform="translate(140, 84)" class="key trans keypos-12">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(140, 84)" class="key keypos-12">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
+<text x="0" y="0" class="key tap">
+<tspan x="0" dy="-1.2em">BT</tspan><tspan x="0" dy="1.2em">CLR</tspan><tspan x="0" dy="1.2em">ALL</tspan>
+</text>
 </g>
-<g transform="translate(196, 91)" class="key trans keypos-13">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(196, 91)" class="key keypos-13">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
+<text x="0" y="0" class="key tap">
+<tspan x="0" dy="-0.6em">BT</tspan><tspan x="0" dy="1.2em">CLR</tspan>
+</text>
 </g>
-<g transform="translate(252, 98)" class="key trans keypos-14">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(252, 98)" class="key keypos-14">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
+<text x="0" y="0" class="key tap"><tspan style="font-size: 64%">&amp;bootloader</tspan></text>
 </g>
-<g transform="translate(476, 98)" class="key trans keypos-15">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(476, 98)" class="key keypos-15">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
+<text x="0" y="0" class="key tap"><tspan style="font-size: 64%">&amp;bootloader</tspan></text>
 </g>
 <g transform="translate(532, 91)" class="key keypos-16">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -1112,8 +1114,8 @@ text.combo { font-size: 6px; }
 </g>
 </g>
 </g>
-<g transform="translate(30, 1984)" class="layer-Linux Base (BaseGsc GASC)">
-<text x="0" y="28" class="label" id="Linux-Base-BaseGsc-GASC">Linux Base (BaseGsc GASC):</text>
+<g transform="translate(30, 1984)" class="layer-Linux Base (BasG GASC)">
+<text x="0" y="28" class="label" id="Linux-Base-BasG-GASC">Linux Base (BasG GASC):</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 49)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -1258,12 +1260,12 @@ text.combo { font-size: 6px; }
 </g>
 <g transform="translate(230, 213) rotate(15.0)" class="key keypos-31">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">SPACE</text>
+<text x="0" y="0" class="key tap">TAB</text>
 <text x="0" y="24" class="key hold">cursor</text>
 </g>
 <g transform="translate(295, 224) rotate(30.0)" class="key keypos-32">
 <rect rx="6" ry="6" x="-26" y="-40" width="52" height="80" class="key"/>
-<text x="0" y="0" class="key tap">TAB</text>
+<text x="0" y="0" class="key tap">SPACE</text>
 <text x="0" y="38" class="key hold">number</text>
 </g>
 <g transform="translate(433, 224) rotate(-30.0)" class="key keypos-33">
@@ -1281,8 +1283,8 @@ text.combo { font-size: 6px; }
 </g>
 </g>
 </g>
-<g transform="translate(30, 2315)" class="layer-Linux Cursor (CrsrGsc GASC)">
-<text x="0" y="28" class="label" id="Linux-Cursor-CrsrGsc-GASC">Linux Cursor (CrsrGsc GASC):</text>
+<g transform="translate(30, 2315)" class="layer-Linux Cursor (CsrG GASC)">
+<text x="0" y="28" class="label" id="Linux-Cursor-CsrG-GASC">Linux Cursor (CsrG GASC):</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 49)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -1443,8 +1445,8 @@ text.combo { font-size: 6px; }
 </g>
 </g>
 </g>
-<g transform="translate(30, 2645)" class="layer-Linux Number Pad (CrsrGsc GASC)">
-<text x="0" y="28" class="label" id="Linux-Number-Pad-CrsrGsc-GASC">Linux Number Pad (CrsrGsc GASC):</text>
+<g transform="translate(30, 2645)" class="layer-Linux Number Pad (NumG GASC)">
+<text x="0" y="28" class="label" id="Linux-Number-Pad-NumG-GASC">Linux Number Pad (NumG GASC):</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 49)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
@@ -1615,8 +1617,8 @@ text.combo { font-size: 6px; }
 </g>
 </g>
 </g>
-<g transform="translate(30, 2976)" class="layer-Linux Symbol Pad (SyPdGsc GASC)">
-<text x="0" y="28" class="label" id="Linux-Symbol-Pad-SyPdGsc-GASC">Linux Symbol Pad (SyPdGsc GASC):</text>
+<g transform="translate(30, 2976)" class="layer-Linux Symbol Pad (SymG GASC)">
+<text x="0" y="28" class="label" id="Linux-Symbol-Pad-SymG-GASC">Linux Symbol Pad (SymG GASC):</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 49)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
