@@ -22,8 +22,6 @@ parse_config:
     lthm_v_cags: { hidden: true }
     lthm_v_gasc: { hidden: true }
     gui_return_cags: { align: right, offset: -1.5 }
-    comment_out_line_cags: { align: left, offset: 0.25 }
-    activate_terminal_cags: { align: left, offset: 0.25 }
 
   # Short names on layer-tap / &mo legends (keys must match display-name from corne.keymap)
   # https://github.com/caksoylar/keymap-drawer/blob/main/CONFIGURATION.md#layer_legend_map
@@ -82,8 +80,6 @@ parse_config:
 
     # Combos
     '&kp LG(RET)': gui+ret
-    '&kp LC(GRAVE)': terminal
-    '&kp LG(FSLH)': comment
 
     # Behaviors
     # '&bootloader': BOOT

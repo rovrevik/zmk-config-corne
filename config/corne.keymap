@@ -778,22 +778,6 @@ zmk/app/dts/bindings/zmk,combos.yaml
             key-positions = <LGUI_KEY_POSITION_C RT_RET_KEY_POSITION>;
             layers = <BASE_C>;
         };
-
-        // activate_terminal: grave + under grave on base layer
-        activate_terminal_cags {
-            // default is sufficient timeout-ms = <COMBO_TIMEOUT_MS>;
-            bindings = <&kp LC(GRAVE)>;
-            key-positions = <GRAVE_KEY_POSITION GRAVE_COMBO_KEY_POSITION>;
-            layers = <BASE_C>;
-        };
-
-        // comment_out_line: grave + under grave on cursor layer
-        comment_out_line_cags {
-            // default is sufficient timeout-ms = <COMBO_TIMEOUT_MS>;
-            bindings = <&kp LG(FSLH)>;
-            key-positions = <GRAVE_KEY_POSITION GRAVE_COMBO_KEY_POSITION>;
-            layers = <CURSOR_C>;
-        };
     };
 
     //
